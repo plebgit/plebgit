@@ -2,7 +2,6 @@
 
 🔹 **Cloud Support Engineer** pursuing my **Bachelor’s in Cloud Computing** and specializing in **Azure & cloud migrations**.  
 🔹 Focused on building expertise in **cloud administration, migrations, and modernization** to support defense and enterprise cloud initiatives.  
-🔹 Actively working on **hands-on labs and projects** (see below) while preparing for **AZ-104** and advanced Azure certifications.
 
 ---
 
